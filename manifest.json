@@ -1,0 +1,37 @@
+{
+  "business": "Wing Wah Restaurant",
+  "vertical": "restaurant",
+  "category": "Chinese restaurant",
+  "city": "Warren MI",
+  "slug": "wing-wah-restaurant",
+  "art_direction": "Soul-food amber warmth; inviting serif display",
+  "theme_key": "soul-amber",
+  "layout_variant": 1,
+  "colors": {
+    "ink": "#1C1410",
+    "paper": "#FFF9F0",
+    "accent": "#D97706",
+    "secondary": "#059669"
+  },
+  "assumptions": [
+    "Hours are placeholders \u2014 owner confirms real schedule",
+    "Prices/menus are placeholders for layout",
+    "Gallery slots need real photos",
+    "Map uses Google Maps directions link"
+  ],
+  "placeholders_for_client": [
+    "Confirmed business hours",
+    "Real prices / menu items",
+    "Photos for gallery slots",
+    "Optional: social links"
+  ],
+  "contact": {
+    "phone": "(586) 776-8396",
+    "address": "15138 E 13 Mile Rd, Warren MI 48088",
+    "email": ""
+  },
+  "deploy": {
+    "primary": "replit-static",
+    "also_compatible": "github-pages"
+  }
+}
